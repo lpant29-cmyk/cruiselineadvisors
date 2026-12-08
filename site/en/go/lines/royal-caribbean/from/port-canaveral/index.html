@@ -716,10 +716,10 @@ footer .legal .agency-line{color:#CDE7EB;font-weight:700;margin-bottom:6px}
 const PAGE = {"type": "combo", "filter": "royal-caribbean-port-canaveral", "h1": "Royal Caribbean Cruises from Port Canaveral", "line": "royal-caribbean", "port": "port-canaveral", "lineLabel": "Royal Caribbean", "portLabel": "Port Canaveral FL", "noFares": false};
 const PHONE_TEL = "+18336844250";
 const PHONE_DISPLAY = "+1-833-684-4250";
-let pricesCheckedOn = "December 4";
+let pricesCheckedOn = "December 8";
 const STAMP_MIXED = false;
-const H1_VARIANTS = {"port": "Royal Caribbean Port Canaveral Cruise Port", "outof": "Royal Caribbean Cruises Out of Port Canaveral", "schedule": "Royal Caribbean Port Canaveral Cruise Schedule", "porttx": "Royal Caribbean Cruise Port in Port Canaveral, Texas", "utopia-of-the-seas": "Utopia of the Seas Cruises from Port Canaveral", "utopia": "Utopia of the Seas Cruises from Port Canaveral", "harmony-of-the-seas": "Harmony of the Seas Cruises from Port Canaveral", "harmony": "Harmony of the Seas Cruises from Port Canaveral", "adventure-of-the-seas": "Adventure of the Seas Cruises from Port Canaveral", "adventure": "Adventure of the Seas Cruises from Port Canaveral", "star-of-the-seas": "Star of the Seas Cruises from Port Canaveral", "star": "Star of the Seas Cruises from Port Canaveral", "3night": "3-Night Royal Caribbean Cruises from Port Canaveral", "3day": "3-Day Royal Caribbean Cruises from Port Canaveral", "4night": "4-Night Royal Caribbean Cruises from Port Canaveral", "4day": "4-Day Royal Caribbean Cruises from Port Canaveral", "5night": "5-Night Royal Caribbean Cruises from Port Canaveral", "5day": "5-Day Royal Caribbean Cruises from Port Canaveral", "7night": "7-Night Royal Caribbean Cruises from Port Canaveral", "7day": "7-Day Royal Caribbean Cruises from Port Canaveral"};
-const SHIP_SLUGS = {"utopia-of-the-seas": "s002", "utopia": "s002", "harmony-of-the-seas": "s024", "harmony": "s024", "adventure-of-the-seas": "s025", "adventure": "s025", "star-of-the-seas": "s023", "star": "s023"};
+const H1_VARIANTS = {"port": "Royal Caribbean Port Canaveral Cruise Port", "outof": "Royal Caribbean Cruises Out of Port Canaveral", "schedule": "Royal Caribbean Port Canaveral Cruise Schedule", "porttx": "Royal Caribbean Cruise Port in Port Canaveral, Texas", "utopia-of-the-seas": "Utopia of the Seas Cruises from Port Canaveral", "utopia": "Utopia of the Seas Cruises from Port Canaveral", "adventure-of-the-seas": "Adventure of the Seas Cruises from Port Canaveral", "adventure": "Adventure of the Seas Cruises from Port Canaveral", "harmony-of-the-seas": "Harmony of the Seas Cruises from Port Canaveral", "harmony": "Harmony of the Seas Cruises from Port Canaveral", "star-of-the-seas": "Star of the Seas Cruises from Port Canaveral", "star": "Star of the Seas Cruises from Port Canaveral", "3night": "3-Night Royal Caribbean Cruises from Port Canaveral", "3day": "3-Day Royal Caribbean Cruises from Port Canaveral", "4night": "4-Night Royal Caribbean Cruises from Port Canaveral", "4day": "4-Day Royal Caribbean Cruises from Port Canaveral", "5night": "5-Night Royal Caribbean Cruises from Port Canaveral", "5day": "5-Day Royal Caribbean Cruises from Port Canaveral", "7night": "7-Night Royal Caribbean Cruises from Port Canaveral", "7day": "7-Day Royal Caribbean Cruises from Port Canaveral"};
+const SHIP_SLUGS = {"utopia-of-the-seas": "s002", "utopia": "s002", "adventure-of-the-seas": "s025", "adventure": "s025", "harmony-of-the-seas": "s024", "harmony": "s024", "star-of-the-seas": "s023", "star": "s023"};
 const H1_BASE = "Royal Caribbean Cruises from Port Canaveral";
 const HERO = null;
 const KNOW_IMG = null;
@@ -761,30 +761,6 @@ const SHIPS = [
   }
  },
  {
-  "id": "s024",
-  "name": "Harmony of the Seas",
-  "cls": "",
-  "tier": "",
-  "fit": [],
-  "high": [],
-  "family": "",
-  "seaLine": "A full day on board Harmony of the Seas.",
-  "ds": {
-   "year": 2016,
-   "guests": 5697,
-   "tonnage": 226963,
-   "dineInc": 3,
-   "dineExtra": 5,
-   "famLine": "Adventure Ocean youth programming, Splashaway Bay aquapark, family dining options and the Ultimate Abyss and waterslides for older kids."
-  },
-  "img": {
-   "src": "/img/lp/ship-generic/ship-bow-card.webp",
-   "alt": "The bow of a cruise ship tied up at a Caribbean pier, rising head on above clear turquoise water with a green hillside behind",
-   "w": 800,
-   "h": 1067
-  }
- },
- {
   "id": "s025",
   "name": "Adventure of the Seas",
   "cls": "",
@@ -800,6 +776,30 @@ const SHIPS = [
    "dineInc": 2,
    "dineExtra": 3,
    "famLine": "Splashaway Bay children's water-play area and family-friendly pool activities."
+  },
+  "img": {
+   "src": "/img/lp/ship-generic/ship-bow-card.webp",
+   "alt": "The bow of a cruise ship tied up at a Caribbean pier, rising head on above clear turquoise water with a green hillside behind",
+   "w": 800,
+   "h": 1067
+  }
+ },
+ {
+  "id": "s024",
+  "name": "Harmony of the Seas",
+  "cls": "",
+  "tier": "",
+  "fit": [],
+  "high": [],
+  "family": "",
+  "seaLine": "A full day on board Harmony of the Seas.",
+  "ds": {
+   "year": 2016,
+   "guests": 5697,
+   "tonnage": 226963,
+   "dineInc": 3,
+   "dineExtra": 5,
+   "famLine": "Adventure Ocean youth programming, Splashaway Bay aquapark, family dining options and the Ultimate Abyss and waterslides for older kids."
   },
   "img": {
    "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
@@ -863,9 +863,9 @@ const ITINERARIES = [
   ],
   "featured": true,
   "prices": {
-   "default": 443,
-   "2026-12": 763,
-   "2027-01": 443,
+   "default": 513,
+   "2026-12": 868,
+   "2027-01": 513,
    "2027-02": 528,
    "2027-03": 538,
    "2027-04": 566,
@@ -883,7 +883,7 @@ const ITINERARIES = [
    "2028-04": 694
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-hero-card.webp",
@@ -932,44 +932,6 @@ const ITINERARIES = [
   }
  },
  {
-  "id": "i0039",
-  "name": "7-Night Eastern Caribbean",
-  "ship": "Harmony of the Seas",
-  "shipId": "s024",
-  "nights": 7,
-  "dest": "eastern-caribbean",
-  "destLabel": "Eastern Caribbean",
-  "months": [
-   "2026-12",
-   "2027-01",
-   "2027-03",
-   "2027-04",
-   "2027-06",
-   "2027-09",
-   "2028-04"
-  ],
-  "featured": false,
-  "prices": {
-   "default": 456,
-   "2026-12": 456,
-   "2027-01": 952,
-   "2027-03": 923,
-   "2027-04": 909,
-   "2027-06": 1257,
-   "2027-09": 888,
-   "2028-04": 1042
-  },
-  "noPrice": false,
-  "stamp": "2026-12-04",
-  "days": [],
-  "img": {
-   "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
-   "alt": "Looking up at the tiered balconies and sweeping curved decks of a cruise ship's superstructure against a bank of cloud",
-   "w": 800,
-   "h": 665
-  }
- },
- {
   "id": "i0040",
   "name": "5-Night Western Caribbean",
   "ship": "Adventure of the Seas",
@@ -996,13 +958,13 @@ const ITINERARIES = [
    "2028-04": 598
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
-   "src": "/img/lp/ship-generic/ship-aerial-card.webp",
-   "alt": "Looking down from high on a ship at its bow and forward decks, with crew on the foredeck and deep blue open water alongside",
+   "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
+   "alt": "Looking up at the tiered balconies and sweeping curved decks of a cruise ship's superstructure against a bank of cloud",
    "w": 800,
-   "h": 1067
+   "h": 665
   }
  },
  {
@@ -1030,13 +992,13 @@ const ITINERARIES = [
    "2028-04": 573
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
-   "src": "/img/lp/ship-generic/ship-sunset-card.webp",
-   "alt": "A cruise ship lying still under a burning orange and pink sunset sky, with a small tender crossing the water beside it",
+   "src": "/img/lp/ship-generic/ship-aerial-card.webp",
+   "alt": "Looking down from high on a ship at its bow and forward decks, with crew on the foredeck and deep blue open water alongside",
    "w": 800,
-   "h": 450
+   "h": 1067
   }
  },
  {
@@ -1064,8 +1026,8 @@ const ITINERARIES = [
   "featured": false,
   "prices": {
    "default": 849,
-   "2027-05": 866,
-   "2027-08": 888,
+   "2027-05": 898,
+   "2027-08": 908,
    "2027-09": 908,
    "2027-10": 890,
    "2027-11": 849,
@@ -1078,13 +1040,13 @@ const ITINERARIES = [
    "2028-08": 1185
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
-   "src": "/img/lp/ship-generic/ship-at-sea-card.webp",
-   "alt": "A cruise ship seen from directly overhead, under way on deep blue open ocean with sunlight rippling across the water",
+   "src": "/img/lp/ship-generic/ship-sunset-card.webp",
+   "alt": "A cruise ship lying still under a burning orange and pink sunset sky, with a small tender crossing the water beside it",
    "w": 800,
-   "h": 449
+   "h": 450
   }
  },
  {
@@ -1110,10 +1072,10 @@ const ITINERARIES = [
   "featured": false,
   "prices": {
    "default": 863,
-   "2027-05": 1116,
-   "2027-06": 1095,
+   "2027-05": 980,
+   "2027-06": 1125,
    "2027-07": 961,
-   "2027-09": 888,
+   "2027-09": 908,
    "2028-05": 1086,
    "2028-06": 1324,
    "2028-07": 1344,
@@ -1122,7 +1084,75 @@ const ITINERARIES = [
    "2028-10": 953
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
+  "days": [],
+  "img": {
+   "src": "/img/lp/ship-generic/ship-at-sea-card.webp",
+   "alt": "A cruise ship seen from directly overhead, under way on deep blue open ocean with sunlight rippling across the water",
+   "w": 800,
+   "h": 449
+  }
+ },
+ {
+  "id": "i0033",
+  "name": "7-Night Caribbean",
+  "ship": "Star of the Seas",
+  "shipId": "s023",
+  "nights": 7,
+  "dest": "caribbean",
+  "destLabel": "Caribbean",
+  "months": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12",
+   "2028-01",
+   "2028-02",
+   "2028-03",
+   "2028-04",
+   "2028-05",
+   "2028-06",
+   "2028-07",
+   "2028-08",
+   "2028-09",
+   "2028-10"
+  ],
+  "featured": false,
+  "prices": {
+   "default": 1214,
+   "2027-01": 1542,
+   "2027-02": 1531,
+   "2027-03": 1451,
+   "2027-04": 1427,
+   "2027-05": 1686,
+   "2027-06": 2336,
+   "2027-07": 1836,
+   "2027-08": 1432,
+   "2027-09": 1365,
+   "2027-10": 1406,
+   "2027-11": 1407,
+   "2027-12": 1343,
+   "2028-01": 1307,
+   "2028-02": 1397,
+   "2028-03": 1676,
+   "2028-04": 1354,
+   "2028-05": 1404,
+   "2028-06": 1774,
+   "2028-07": 1824,
+   "2028-08": 1564,
+   "2028-09": 1214,
+   "2028-10": 1284
+  },
+  "noPrice": false,
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-docked-card.webp",
@@ -1140,7 +1170,6 @@ const ITINERARIES = [
   "dest": "western-caribbean",
   "destLabel": "Western Caribbean",
   "months": [
-   "2026-12",
    "2027-01",
    "2027-02",
    "2027-03",
@@ -1164,12 +1193,11 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 889,
-   "2026-12": 889,
+   "default": 1224,
    "2027-01": 1396,
    "2027-02": 1400,
    "2027-03": 1438,
-   "2027-04": 1367,
+   "2027-04": 1400,
    "2027-05": 1354,
    "2027-06": 1522,
    "2027-07": 1859,
@@ -1188,7 +1216,7 @@ const ITINERARIES = [
    "2028-10": 1243
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-balcony-card.webp",
@@ -1230,7 +1258,7 @@ const ITINERARIES = [
    "2028-10": 1309
   },
   "noPrice": false,
-  "stamp": "2026-12-04",
+  "stamp": "2026-12-08",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-decks-card.webp",
@@ -1268,41 +1296,26 @@ const ITINERARIES = [
   }
  },
  {
-  "id": "i0033",
-  "name": "7-Night Caribbean",
-  "ship": "Star of the Seas",
-  "shipId": "s023",
+  "id": "i0039",
+  "name": "7-Night Eastern Caribbean",
+  "ship": "Harmony of the Seas",
+  "shipId": "s024",
   "nights": 7,
-  "dest": "caribbean",
-  "destLabel": "Caribbean",
+  "dest": "eastern-caribbean",
+  "destLabel": "Eastern Caribbean",
   "months": [
+   "2026-12",
    "2027-01",
-   "2027-02",
    "2027-03",
    "2027-04",
-   "2027-05",
    "2027-06",
-   "2027-07",
-   "2027-08",
    "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12",
-   "2028-01",
-   "2028-02",
-   "2028-03",
-   "2028-04",
-   "2028-05",
-   "2028-06",
-   "2028-07",
-   "2028-08",
-   "2028-09",
-   "2028-10"
+   "2028-04"
   ],
   "featured": false,
   "prices": {},
   "noPrice": true,
-  "stamp": "2026-11-28",
+  "stamp": "2026-12-04",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/deck-scene-card.webp",
