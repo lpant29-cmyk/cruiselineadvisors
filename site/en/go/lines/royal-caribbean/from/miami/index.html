@@ -716,10 +716,10 @@ footer .legal .agency-line{color:#CDE7EB;font-weight:700;margin-bottom:6px}
 const PAGE = {"type": "combo", "filter": "royal-caribbean-miami", "h1": "Royal Caribbean Cruises from Miami", "line": "royal-caribbean", "port": "miami", "lineLabel": "Royal Caribbean", "portLabel": "Miami FL", "noFares": false};
 const PHONE_TEL = "+18336844250";
 const PHONE_DISPLAY = "+1-833-684-4250";
-let pricesCheckedOn = "December 11";
-const STAMP_MIXED = true;
-const H1_VARIANTS = {"port": "Royal Caribbean Miami Cruise Port", "outof": "Royal Caribbean Cruises Out of Miami", "schedule": "Royal Caribbean Miami Cruise Schedule", "porttx": "Royal Caribbean Cruise Port in Miami, Texas", "wonder-of-the-seas": "Wonder of the Seas Cruises from Miami", "wonder": "Wonder of the Seas Cruises from Miami", "freedom-of-the-seas": "Freedom of the Seas Cruises from Miami", "freedom": "Freedom of the Seas Cruises from Miami", "independence-of-the-seas": "Independence of the Seas Cruises from Miami", "independence": "Independence of the Seas Cruises from Miami", "allure-of-the-seas": "Allure of the Seas Cruises from Miami", "allure": "Allure of the Seas Cruises from Miami", "icon-of-the-seas": "Icon of the Seas Cruises from Miami", "icon": "Icon of the Seas Cruises from Miami", "hero-of-the-seas": "Hero of the Seas Cruises from Miami", "hero": "Hero of the Seas Cruises from Miami", "3night": "3-Night Royal Caribbean Cruises from Miami", "3day": "3-Day Royal Caribbean Cruises from Miami", "4night": "4-Night Royal Caribbean Cruises from Miami", "4day": "4-Day Royal Caribbean Cruises from Miami", "5night": "5-Night Royal Caribbean Cruises from Miami", "5day": "5-Day Royal Caribbean Cruises from Miami", "7night": "7-Night Royal Caribbean Cruises from Miami", "7day": "7-Day Royal Caribbean Cruises from Miami", "9night": "9-Night Royal Caribbean Cruises from Miami", "9day": "9-Day Royal Caribbean Cruises from Miami"};
-const SHIP_SLUGS = {"wonder-of-the-seas": "s003", "wonder": "s003", "freedom-of-the-seas": "s021", "freedom": "s021", "independence-of-the-seas": "s022", "independence": "s022", "allure-of-the-seas": "s020", "allure": "s020", "icon-of-the-seas": "s001", "icon": "s001", "hero-of-the-seas": "s019", "hero": "s019"};
+let pricesCheckedOn = "December 14";
+const STAMP_MIXED = false;
+const H1_VARIANTS = {"port": "Royal Caribbean Miami Cruise Port", "outof": "Royal Caribbean Cruises Out of Miami", "schedule": "Royal Caribbean Miami Cruise Schedule", "porttx": "Royal Caribbean Cruise Port in Miami, Texas", "wonder-of-the-seas": "Wonder of the Seas Cruises from Miami", "wonder": "Wonder of the Seas Cruises from Miami", "freedom-of-the-seas": "Freedom of the Seas Cruises from Miami", "freedom": "Freedom of the Seas Cruises from Miami", "independence-of-the-seas": "Independence of the Seas Cruises from Miami", "independence": "Independence of the Seas Cruises from Miami", "allure-of-the-seas": "Allure of the Seas Cruises from Miami", "allure": "Allure of the Seas Cruises from Miami", "hero-of-the-seas": "Hero of the Seas Cruises from Miami", "hero": "Hero of the Seas Cruises from Miami", "icon-of-the-seas": "Icon of the Seas Cruises from Miami", "icon": "Icon of the Seas Cruises from Miami", "3night": "3-Night Royal Caribbean Cruises from Miami", "3day": "3-Day Royal Caribbean Cruises from Miami", "4night": "4-Night Royal Caribbean Cruises from Miami", "4day": "4-Day Royal Caribbean Cruises from Miami", "5night": "5-Night Royal Caribbean Cruises from Miami", "5day": "5-Day Royal Caribbean Cruises from Miami", "7night": "7-Night Royal Caribbean Cruises from Miami", "7day": "7-Day Royal Caribbean Cruises from Miami", "9night": "9-Night Royal Caribbean Cruises from Miami", "9day": "9-Day Royal Caribbean Cruises from Miami"};
+const SHIP_SLUGS = {"wonder-of-the-seas": "s003", "wonder": "s003", "freedom-of-the-seas": "s021", "freedom": "s021", "independence-of-the-seas": "s022", "independence": "s022", "allure-of-the-seas": "s020", "allure": "s020", "hero-of-the-seas": "s019", "hero": "s019", "icon-of-the-seas": "s001", "icon": "s001"};
 const H1_BASE = "Royal Caribbean Cruises from Miami";
 const HERO = null;
 const KNOW_IMG = null;
@@ -829,6 +829,23 @@ const SHIPS = [
   }
  },
  {
+  "id": "s019",
+  "name": "Hero of the Seas",
+  "cls": "",
+  "tier": "",
+  "fit": [],
+  "high": [],
+  "family": "",
+  "seaLine": "A full day on board Hero of the Seas.",
+  "ds": null,
+  "img": {
+   "src": "/img/lp/ship-generic/ship-aerial-card.webp",
+   "alt": "Looking down from high on a ship at its bow and forward decks, with crew on the foredeck and deep blue open water alongside",
+   "w": 800,
+   "h": 1067
+  }
+ },
+ {
   "id": "s001",
   "name": "Icon of the Seas",
   "cls": "Icon class",
@@ -854,23 +871,6 @@ const SHIPS = [
    "famLine": "Family spaces on board include Surfside, Splashaway Bay, Adventure Ocean, Social020, Once Upon a Bedtime Story and Steel Pan Family Jam."
   },
   "img": {
-   "src": "/img/lp/ship-generic/ship-aerial-card.webp",
-   "alt": "Looking down from high on a ship at its bow and forward decks, with crew on the foredeck and deep blue open water alongside",
-   "w": 800,
-   "h": 1067
-  }
- },
- {
-  "id": "s019",
-  "name": "Hero of the Seas",
-  "cls": "",
-  "tier": "",
-  "fit": [],
-  "high": [],
-  "family": "",
-  "seaLine": "A full day on board Hero of the Seas.",
-  "ds": null,
-  "img": {
    "src": "/img/lp/ship-generic/ship-decks-card.webp",
    "alt": "A ship's pool deck at twilight, its long pool and hot tubs lit blue beneath a floodlit funnel and strings of deck lights",
    "w": 800,
@@ -888,7 +888,6 @@ const ITINERARIES = [
   "dest": "bahamas",
   "destLabel": "Bahamas",
   "months": [
-   "2026-12",
    "2027-01",
    "2027-02",
    "2027-03",
@@ -908,16 +907,15 @@ const ITINERARIES = [
   ],
   "featured": true,
   "prices": {
-   "default": 357,
-   "2026-12": 609,
-   "2027-01": 378,
-   "2027-02": 375,
-   "2027-03": 357,
-   "2027-04": 408,
-   "2027-05": 441,
-   "2027-06": 544,
-   "2027-07": 581,
-   "2027-08": 506,
+   "default": 372,
+   "2027-01": 438,
+   "2027-02": 430,
+   "2027-03": 438,
+   "2027-04": 372,
+   "2027-05": 483,
+   "2027-06": 516,
+   "2027-07": 535,
+   "2027-08": 500,
    "2027-09": 478,
    "2027-10": 500,
    "2027-11": 491,
@@ -928,7 +926,7 @@ const ITINERARIES = [
    "2028-04": 602
   },
   "noPrice": false,
-  "stamp": "2026-12-08",
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-hero-card.webp",
@@ -996,14 +994,14 @@ const ITINERARIES = [
   "prices": {
    "default": 548,
    "2027-11": 548,
-   "2027-12": 675,
-   "2028-01": 738,
-   "2028-02": 749,
-   "2028-03": 787,
-   "2028-04": 747
+   "2027-12": 612,
+   "2028-01": 675,
+   "2028-02": 686,
+   "2028-03": 725,
+   "2028-04": 685
   },
   "noPrice": false,
-  "stamp": "2026-12-11",
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
@@ -1028,14 +1026,14 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 630,
-   "2027-01": 630,
-   "2027-02": 818,
-   "2027-03": 910,
+   "default": 599,
+   "2027-01": 615,
+   "2027-02": 599,
+   "2027-03": 903,
    "2027-04": 701
   },
   "noPrice": false,
-  "stamp": "2026-12-11",
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-aerial-card.webp",
@@ -1053,63 +1051,23 @@ const ITINERARIES = [
   "dest": "eastern-caribbean",
   "destLabel": "Eastern Caribbean",
   "months": [
-   "2027-01",
    "2027-02",
    "2027-03"
   ],
   "featured": false,
   "prices": {
    "default": 957,
-   "2027-01": 1310,
    "2027-02": 957,
-   "2027-03": 1027
+   "2027-03": 978
   },
   "noPrice": false,
-  "stamp": "2026-12-11",
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-sunset-card.webp",
    "alt": "A cruise ship lying still under a burning orange and pink sunset sky, with a small tender crossing the water beside it",
    "w": 800,
    "h": 450
-  }
- },
- {
-  "id": "i0021",
-  "name": "7-Night Eastern Caribbean",
-  "ship": "Icon of the Seas",
-  "shipId": "s001",
-  "nights": 7,
-  "dest": "eastern-caribbean",
-  "destLabel": "Eastern Caribbean",
-  "months": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07"
-  ],
-  "featured": false,
-  "prices": {
-   "default": 1411,
-   "2027-01": 1853,
-   "2027-02": 1533,
-   "2027-03": 1583,
-   "2027-04": 1430,
-   "2027-05": 1411,
-   "2027-06": 1651,
-   "2027-07": 1661
-  },
-  "noPrice": false,
-  "stamp": "2026-12-11",
-  "days": [],
-  "img": {
-   "src": "/img/lp/ship-generic/ship-at-sea-card.webp",
-   "alt": "A cruise ship seen from directly overhead, under way on deep blue open ocean with sunlight rippling across the water",
-   "w": 800,
-   "h": 449
   }
  },
  {
@@ -1139,25 +1097,63 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 1415,
+   "default": 1303,
    "2027-08": 1656,
-   "2027-09": 1486,
-   "2027-10": 1465,
-   "2027-11": 1516,
+   "2027-09": 1415,
+   "2027-10": 1395,
+   "2027-11": 1443,
    "2027-12": 1527,
-   "2028-01": 1590,
-   "2028-02": 1771,
-   "2028-03": 2028,
-   "2028-04": 1574,
-   "2028-05": 1675,
-   "2028-06": 2155,
-   "2028-07": 2196,
-   "2028-08": 1715,
-   "2028-09": 1415,
-   "2028-10": 1505
+   "2028-01": 1478,
+   "2028-02": 1659,
+   "2028-03": 1915,
+   "2028-04": 1462,
+   "2028-05": 1563,
+   "2028-06": 2042,
+   "2028-07": 2083,
+   "2028-08": 1603,
+   "2028-09": 1303,
+   "2028-10": 1393
   },
   "noPrice": false,
-  "stamp": "2026-12-11",
+  "stamp": "2026-12-14",
+  "days": [],
+  "img": {
+   "src": "/img/lp/ship-generic/ship-at-sea-card.webp",
+   "alt": "A cruise ship seen from directly overhead, under way on deep blue open ocean with sunlight rippling across the water",
+   "w": 800,
+   "h": 449
+  }
+ },
+ {
+  "id": "i0021",
+  "name": "7-Night Eastern Caribbean",
+  "ship": "Icon of the Seas",
+  "shipId": "s001",
+  "nights": 7,
+  "dest": "eastern-caribbean",
+  "destLabel": "Eastern Caribbean",
+  "months": [
+   "2027-01",
+   "2027-02",
+   "2027-03",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ],
+  "featured": false,
+  "prices": {
+   "default": 1411,
+   "2027-01": 1495,
+   "2027-02": 1533,
+   "2027-03": 1583,
+   "2027-04": 1430,
+   "2027-05": 1411,
+   "2027-06": 1651,
+   "2027-07": 1643
+  },
+  "noPrice": false,
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-docked-card.webp",
@@ -1183,15 +1179,15 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 1583,
-   "2027-11": 1583,
-   "2027-12": 1765,
-   "2028-01": 1639,
-   "2028-02": 1775,
-   "2028-03": 1864
+   "default": 1507,
+   "2027-11": 1507,
+   "2027-12": 1653,
+   "2028-01": 1526,
+   "2028-02": 1662,
+   "2028-03": 1752
   },
   "noPrice": false,
-  "stamp": "2026-12-11",
+  "stamp": "2026-12-14",
   "days": [],
   "img": {
    "src": "/img/lp/ship-generic/ship-balcony-card.webp",
