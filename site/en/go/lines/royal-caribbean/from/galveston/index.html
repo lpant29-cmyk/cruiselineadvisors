@@ -735,8 +735,8 @@ footer .legal .agency-line{color:#CDE7EB;font-weight:700;margin-bottom:6px}
 const PAGE = {"type": "combo", "filter": "royal-caribbean-galveston", "h1": "Royal Caribbean Cruises from Galveston", "line": "royal-caribbean", "port": "galveston", "lineLabel": "Royal Caribbean", "portLabel": "Galveston TX", "noFares": false};
 const PHONE_TEL = "+18336844250";
 const PHONE_DISPLAY = "+1-833-684-4250";
-let pricesCheckedOn = "December 28";
-const STAMP_MIXED = false;
+let pricesCheckedOn = "December 31";
+const STAMP_MIXED = true;
 const H1_VARIANTS = {"port": "Royal Caribbean Galveston Cruise Port", "outof": "Royal Caribbean Cruises Out of Galveston", "schedule": "Royal Caribbean Galveston Cruise Schedule", "porttx": "Royal Caribbean Cruise Port in Galveston, Texas", "icon-of-the-seas": "Icon of the Seas Cruises from Galveston", "icon": "Icon of the Seas Cruises from Galveston", "liberty-of-the-seas": "Liberty of the Seas Cruises from Galveston", "liberty": "Liberty of the Seas Cruises from Galveston", "symphony-of-the-seas": "Symphony of the Seas Cruises from Galveston", "symphony": "Symphony of the Seas Cruises from Galveston", "4night": "4-Night Royal Caribbean Cruises from Galveston", "4day": "4-Day Royal Caribbean Cruises from Galveston", "5night": "5-Night Royal Caribbean Cruises from Galveston", "5day": "5-Day Royal Caribbean Cruises from Galveston", "6night": "6-Night Royal Caribbean Cruises from Galveston", "6day": "6-Day Royal Caribbean Cruises from Galveston", "7night": "7-Night Royal Caribbean Cruises from Galveston", "7day": "7-Day Royal Caribbean Cruises from Galveston", "8night": "8-Night Royal Caribbean Cruises from Galveston", "8day": "8-Day Royal Caribbean Cruises from Galveston", "9night": "9-Night Royal Caribbean Cruises from Galveston", "9day": "9-Day Royal Caribbean Cruises from Galveston", "10night": "10-Night Royal Caribbean Cruises from Galveston", "10day": "10-Day Royal Caribbean Cruises from Galveston"};
 const SHIP_SLUGS = {"icon-of-the-seas": "s001", "icon": "s001", "liberty-of-the-seas": "s017", "liberty": "s017", "symphony-of-the-seas": "s018", "symphony": "s018"};
 const H1_BASE = "Royal Caribbean Cruises from Galveston";
@@ -865,9 +865,9 @@ const ITINERARIES = [
   "featured": true,
   "prices": {
    "default": 932,
-   "2027-08": 1329,
-   "2027-09": 1226,
-   "2027-10": 1129,
+   "2027-08": 1304,
+   "2027-09": 1201,
+   "2027-10": 1104,
    "2028-04": 1022,
    "2028-05": 998,
    "2028-06": 1236,
@@ -877,7 +877,7 @@ const ITINERARIES = [
    "2028-10": 932
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -934,98 +934,6 @@ const ITINERARIES = [
    "alt": "Aerial view of a beach club pier and clear turquoise water in Cozumel, Mexico",
    "w": 800,
    "h": 451
-  }
- },
- {
-  "id": "i0007",
-  "name": "4-Night Western Caribbean",
-  "ship": "Liberty of the Seas",
-  "shipId": "s017",
-  "nights": 4,
-  "dest": "western-caribbean",
-  "destLabel": "Western Caribbean",
-  "months": [
-   "2027-01",
-   "2027-02",
-   "2027-03",
-   "2027-04",
-   "2027-05",
-   "2027-06",
-   "2027-07",
-   "2027-08",
-   "2027-09",
-   "2027-10",
-   "2027-11",
-   "2027-12",
-   "2028-01",
-   "2028-02",
-   "2028-03",
-   "2028-04"
-  ],
-  "featured": false,
-  "prices": {
-   "default": 409,
-   "2027-01": 538,
-   "2027-02": 511,
-   "2027-03": 409,
-   "2027-04": 480,
-   "2027-05": 457,
-   "2027-06": 606,
-   "2027-07": 665,
-   "2027-08": 519,
-   "2027-09": 507,
-   "2027-10": 499,
-   "2027-11": 518,
-   "2027-12": 479,
-   "2028-01": 451,
-   "2028-02": 563,
-   "2028-03": 573,
-   "2028-04": 593
-  },
-  "noPrice": false,
-  "stamp": "2026-12-28",
-  "days": [
-   {
-    "n": 1,
-    "p": "galveston",
-    "arr": "",
-    "dep": "4:00 PM",
-    "note": "Embarkation day"
-   },
-   {
-    "n": 2,
-    "p": "at-sea",
-    "arr": "",
-    "dep": "",
-    "note": "At sea"
-   },
-   {
-    "n": 3,
-    "p": "cozumel",
-    "arr": "7:00 AM",
-    "dep": "5:00 PM",
-    "note": ""
-   },
-   {
-    "n": 4,
-    "p": "at-sea",
-    "arr": "",
-    "dep": "",
-    "note": "At sea"
-   },
-   {
-    "n": 5,
-    "p": "galveston",
-    "arr": "7:00 AM",
-    "dep": "",
-    "note": "Disembarkation"
-   }
-  ],
-  "img": {
-   "src": "/img/lp/ship-generic/ship-hero-card.webp",
-   "alt": "A large modern cruise ship under way at dusk, its tiered balconies and lit decks standing against a bank of evening cloud",
-   "w": 800,
-   "h": 562
   }
  },
  {
@@ -1128,6 +1036,96 @@ const ITINERARIES = [
   }
  },
  {
+  "id": "i0007",
+  "name": "4-Night Western Caribbean",
+  "ship": "Liberty of the Seas",
+  "shipId": "s017",
+  "nights": 4,
+  "dest": "western-caribbean",
+  "destLabel": "Western Caribbean",
+  "months": [
+   "2027-01",
+   "2027-02",
+   "2027-04",
+   "2027-05",
+   "2027-06",
+   "2027-07",
+   "2027-08",
+   "2027-09",
+   "2027-10",
+   "2027-11",
+   "2027-12",
+   "2028-01",
+   "2028-02",
+   "2028-03",
+   "2028-04"
+  ],
+  "featured": false,
+  "prices": {
+   "default": 444,
+   "2027-01": 538,
+   "2027-02": 494,
+   "2027-04": 480,
+   "2027-05": 444,
+   "2027-06": 594,
+   "2027-07": 653,
+   "2027-08": 506,
+   "2027-09": 495,
+   "2027-10": 487,
+   "2027-11": 506,
+   "2027-12": 466,
+   "2028-01": 451,
+   "2028-02": 563,
+   "2028-03": 573,
+   "2028-04": 593
+  },
+  "noPrice": false,
+  "stamp": "2026-12-31",
+  "days": [
+   {
+    "n": 1,
+    "p": "galveston",
+    "arr": "",
+    "dep": "4:00 PM",
+    "note": "Embarkation day"
+   },
+   {
+    "n": 2,
+    "p": "at-sea",
+    "arr": "",
+    "dep": "",
+    "note": "At sea"
+   },
+   {
+    "n": 3,
+    "p": "cozumel",
+    "arr": "7:00 AM",
+    "dep": "5:00 PM",
+    "note": ""
+   },
+   {
+    "n": 4,
+    "p": "at-sea",
+    "arr": "",
+    "dep": "",
+    "note": "At sea"
+   },
+   {
+    "n": 5,
+    "p": "galveston",
+    "arr": "7:00 AM",
+    "dep": "",
+    "note": "Disembarkation"
+   }
+  ],
+  "img": {
+   "src": "/img/lp/ship-generic/ship-hero-card.webp",
+   "alt": "A large modern cruise ship under way at dusk, its tiered balconies and lit decks standing against a bank of evening cloud",
+   "w": 800,
+   "h": 562
+  }
+ },
+ {
   "id": "i0012",
   "name": "6-Night Western Caribbean (Belize)",
   "ship": "Liberty of the Seas",
@@ -1144,7 +1142,7 @@ const ITINERARIES = [
    "2028-02": 667
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1204,6 +1202,86 @@ const ITINERARIES = [
   }
  },
  {
+  "id": "i0009",
+  "name": "6-Night Western Caribbean",
+  "ship": "Symphony of the Seas",
+  "shipId": "s018",
+  "nights": 6,
+  "dest": "western-caribbean",
+  "destLabel": "Western Caribbean",
+  "months": [
+   "2027-05",
+   "2027-06",
+   "2027-07"
+  ],
+  "featured": false,
+  "prices": {
+   "default": 724,
+   "2027-05": 724,
+   "2027-06": 974,
+   "2027-07": 974
+  },
+  "noPrice": false,
+  "stamp": "2026-12-31",
+  "days": [
+   {
+    "n": 1,
+    "p": "galveston",
+    "arr": "",
+    "dep": "3:00 PM",
+    "note": "Embarkation day"
+   },
+   {
+    "n": 2,
+    "p": "at-sea",
+    "arr": "",
+    "dep": "",
+    "note": "At sea"
+   },
+   {
+    "n": 3,
+    "p": "costa-maya",
+    "arr": "11:59 AM",
+    "dep": "7:00 PM",
+    "note": ""
+   },
+   {
+    "n": 4,
+    "p": "roatan",
+    "arr": "7:00 AM",
+    "dep": "3:00 PM",
+    "note": ""
+   },
+   {
+    "n": 5,
+    "p": "cozumel",
+    "arr": "7:00 AM",
+    "dep": "5:00 PM",
+    "note": ""
+   },
+   {
+    "n": 6,
+    "p": "at-sea",
+    "arr": "",
+    "dep": "",
+    "note": "At sea"
+   },
+   {
+    "n": 7,
+    "p": "galveston",
+    "arr": "7:00 AM",
+    "dep": "",
+    "note": "Disembarkation"
+   }
+  ],
+  "img": {
+   "src": "/img/lp/port/roatan-card.webp",
+   "alt": "White sand and clear blue water at Camp Bay beach on Roatan, Honduras",
+   "w": 800,
+   "h": 600
+  }
+ },
+ {
   "id": "i0010",
   "name": "7-Night Western Caribbean",
   "ship": "Symphony of the Seas",
@@ -1212,21 +1290,19 @@ const ITINERARIES = [
   "dest": "western-caribbean",
   "destLabel": "Western Caribbean",
   "months": [
-   "2027-01",
    "2027-02",
    "2027-03",
    "2027-04"
   ],
   "featured": false,
   "prices": {
-   "default": 729,
-   "2027-01": 1189,
-   "2027-02": 950,
+   "default": 734,
+   "2027-02": 1072,
    "2027-03": 964,
-   "2027-04": 729
+   "2027-04": 734
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1286,10 +1362,10 @@ const ITINERARIES = [
    }
   ],
   "img": {
-   "src": "/img/lp/port/roatan-card.webp",
-   "alt": "White sand and clear blue water at Camp Bay beach on Roatan, Honduras",
+   "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
+   "alt": "Looking up at the tiered balconies and sweeping curved decks of a cruise ship's superstructure against a bank of cloud",
    "w": 800,
-   "h": 600
+   "h": 665
   }
  },
  {
@@ -1307,11 +1383,11 @@ const ITINERARIES = [
   "featured": false,
   "prices": {
    "default": 742,
-   "2027-12": 1077,
+   "2027-12": 1052,
    "2028-04": 742
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1364,86 +1440,6 @@ const ITINERARIES = [
    }
   ],
   "img": {
-   "src": "/img/lp/ship-generic/ship-lowangle-card.webp",
-   "alt": "Looking up at the tiered balconies and sweeping curved decks of a cruise ship's superstructure against a bank of cloud",
-   "w": 800,
-   "h": 665
-  }
- },
- {
-  "id": "i0009",
-  "name": "6-Night Western Caribbean",
-  "ship": "Symphony of the Seas",
-  "shipId": "s018",
-  "nights": 6,
-  "dest": "western-caribbean",
-  "destLabel": "Western Caribbean",
-  "months": [
-   "2027-05",
-   "2027-06",
-   "2027-07"
-  ],
-  "featured": false,
-  "prices": {
-   "default": 750,
-   "2027-05": 750,
-   "2027-06": 1000,
-   "2027-07": 1000
-  },
-  "noPrice": false,
-  "stamp": "2026-12-28",
-  "days": [
-   {
-    "n": 1,
-    "p": "galveston",
-    "arr": "",
-    "dep": "3:00 PM",
-    "note": "Embarkation day"
-   },
-   {
-    "n": 2,
-    "p": "at-sea",
-    "arr": "",
-    "dep": "",
-    "note": "At sea"
-   },
-   {
-    "n": 3,
-    "p": "costa-maya",
-    "arr": "11:59 AM",
-    "dep": "7:00 PM",
-    "note": ""
-   },
-   {
-    "n": 4,
-    "p": "roatan",
-    "arr": "7:00 AM",
-    "dep": "3:00 PM",
-    "note": ""
-   },
-   {
-    "n": 5,
-    "p": "cozumel",
-    "arr": "7:00 AM",
-    "dep": "5:00 PM",
-    "note": ""
-   },
-   {
-    "n": 6,
-    "p": "at-sea",
-    "arr": "",
-    "dep": "",
-    "note": "At sea"
-   },
-   {
-    "n": 7,
-    "p": "galveston",
-    "arr": "7:00 AM",
-    "dep": "",
-    "note": "Disembarkation"
-   }
-  ],
-  "img": {
    "src": "/img/lp/ship-generic/ship-aerial-card.webp",
    "alt": "Looking down from high on a ship at its bow and forward decks, with crew on the foredeck and deep blue open water alongside",
    "w": 800,
@@ -1463,11 +1459,11 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 902,
-   "2027-08": 902
+   "default": 877,
+   "2027-08": 877
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1574,8 +1570,8 @@ const ITINERARIES = [
   "featured": false,
   "prices": {
    "default": 1079,
-   "2027-11": 1316,
-   "2027-12": 1199,
+   "2027-11": 1291,
+   "2027-12": 1174,
    "2028-01": 1199,
    "2028-02": 1199,
    "2028-03": 1299,
@@ -1583,7 +1579,7 @@ const ITINERARIES = [
    "2028-10": 1129
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1664,13 +1660,13 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 1249,
-   "2027-05": 1249,
-   "2027-06": 1299,
-   "2027-07": 1300
+   "default": 1224,
+   "2027-05": 1224,
+   "2027-06": 1274,
+   "2027-07": 1275
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1766,10 +1762,10 @@ const ITINERARIES = [
   "featured": false,
   "prices": {
    "default": 1425,
-   "2027-08": 1629,
-   "2027-09": 1499,
-   "2027-10": 1599,
-   "2027-11": 1499,
+   "2027-08": 1604,
+   "2027-09": 1474,
+   "2027-10": 1574,
+   "2027-11": 1474,
    "2028-05": 1485,
    "2028-06": 1777,
    "2028-07": 1718,
@@ -1778,7 +1774,7 @@ const ITINERARIES = [
    "2028-10": 1568
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
@@ -1864,11 +1860,11 @@ const ITINERARIES = [
   ],
   "featured": false,
   "prices": {
-   "default": 1751,
-   "2027-08": 1751
+   "default": 1726,
+   "2027-08": 1726
   },
   "noPrice": false,
-  "stamp": "2026-12-28",
+  "stamp": "2026-12-31",
   "days": [
    {
     "n": 1,
